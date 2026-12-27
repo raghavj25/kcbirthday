@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07152d"><meta name="description" content="A Krishna-conscious birthday greeting for Nikhil Prabhuji.">
+<title>Hare Krishna · Nikhil Prabhuji</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Noto+Serif+Devanagari:wght@500;600&display=swap');
+:root{--gold:#f4d38a;--cream:#fff4d8;--blue:#07152d;--teal:#0d5260;--saffron:#edaa57}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--blue);color:var(--cream);font-family:'DM Sans',sans-serif}body{overflow-x:hidden}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.page{min-height:100svh;position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 32%,rgba(24,100,111,.48),transparent 48%),radial-gradient(ellipse at 50% 100%,rgba(160,94,42,.2),transparent 45%),linear-gradient(155deg,#07152d 0%,#0a2940 55%,#07152d 100%)}
+.page:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.23;background-image:radial-gradient(#f4d38a 0.7px,transparent .8px);background-size:38px 38px;mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent)}
+.glow{position:absolute;width:min(80vw,650px);aspect-ratio:1;border-radius:50%;left:50%;top:34%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(245,195,108,.13),rgba(245,195,108,.035) 42%,transparent 70%);pointer-events:none}
+.content{width:min(100% - 36px,760px);min-height:100svh;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:54px 0 48px;position:relative}
+.topline{font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:#e9c98c;opacity:.9;margin-bottom:24px}
+.feather{width:76px;height:150px;margin:0 auto 14px;filter:drop-shadow(0 0 18px rgba(83,196,188,.2));animation:sway 5s ease-in-out infinite;transform-origin:bottom}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+h1,h2,p{margin:0}h1{font:500 clamp(42px,9vw,76px)/.98 'Cormorant Garamond',serif;color:var(--gold);text-shadow:0 3px 34px rgba(245,198,116,.17);letter-spacing:-.025em}
+.eyebrow{font:500 clamp(12px,2vw,15px) 'DM Sans',sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#e7d4ad;margin:0 0 15px}
+.name{font:500 clamp(27px,6vw,43px) 'Cormorant Garamond',serif;color:#fff2d6;margin-top:14px}
+.rule{height:1px;width:94px;margin:25px auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.blessing{max-width:530px;font:400 clamp(16px,2.7vw,20px)/1.65 'Cormorant Garamond',serif;color:#e8dfcb}
+.mantra{font:500 clamp(17px,3.3vw,24px)/1.9 'Noto Serif Devanagari',serif;color:var(--gold);margin-top:23px;text-shadow:0 0 22px rgba(245,204,124,.2)}
+.hint{margin-top:32px;display:flex;align-items:center;gap:10px;color:#e8c88e;font-size:11px;letter-spacing:.19em;text-transform:uppercase;animation:pulse 2.3s ease-in-out infinite}
+.arrow{width:22px;height:22px;border:1px solid rgba(244,211,138,.55);border-radius:50%;display:grid;place-items:center;font-size:14px}
+@keyframes pulse{0%,100%{opacity:.55;transform:translateY(0)}50%{opacity:1;transform:translateY(5px)}}
+.reveal{opacity:0;transform:translateY(12px);transition:opacity .9s ease,transform .9s ease}.reveal.show{opacity:1;transform:none}
+.footer{position:absolute;bottom:18px;left:0;right:0;color:rgba(242,222,184,.48);font-size:9px;letter-spacing:.22em;text-transform:uppercase}
+.corner{position:absolute;width:100px;height:100px;border-color:rgba(244,211,138,.28);border-style:solid;opacity:.6}.tl{top:18px;left:18px;border-width:1px 0 0 1px}.tr{top:18px;right:18px;border-width:1px 1px 0 0}.bl{bottom:18px;left:18px;border-width:0 0 1px 1px}.br{bottom:18px;right:18px;border-width:0 1px 1px 0}
+#burstMantra{position:fixed;z-index:6;left:50%;top:48%;width:min(92vw,700px);transform:translate(-50%,-50%) scale(.92);text-align:center;pointer-events:none;opacity:0;color:#ffe5a5;font:600 clamp(19px,4.5vw,34px)/1.9 'Noto Serif Devanagari',serif;text-shadow:0 0 12px #d79e46,0 0 36px #d79e46;transition:opacity .45s,transform .7s cubic-bezier(.2,.8,.2,1)}
+#burstMantra.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+@media(max-height:650px){.content{padding-top:25px;padding-bottom:35px}.feather{height:100px;width:55px;margin-bottom:4px}.topline{margin-bottom:12px}.rule{margin:15px auto}.mantra{margin-top:12px}.hint{margin-top:18px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="page" id="stage">
+<div class="glow"></div><div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="burstMantra" aria-hidden="true">हरे कृष्ण हरे कृष्ण<br>कृष्ण कृष्ण हरे हरे<br>हरे राम हरे राम<br>राम राम हरे हरे</div>
+<section class="content" aria-label="Birthday greeting">
+<div class="topline">A little offering of love & good wishes</div>
+<svg class="feather" viewBox="0 0 90 180" role="img" aria-label="Decorative peacock feather">
+<defs><linearGradient id="stem" x1="0" x2="1"><stop stop-color="#b98b4e"/><stop offset="1" stop-color="#f4d38a"/></linearGradient><radialGradient id="eye"><stop stop-color="#f4d38a"/><stop offset=".22" stop-color="#b65c43"/><stop offset=".42" stop-color="#16a0a0"/><stop offset=".68" stop-color="#164b78"/><stop offset="1" stop-color="#09243c"/></radialGradient></defs>
+<path d="M44 176 C49 126 42 73 46 14" stroke="url(#stem)" stroke-width="2" fill="none"/>
+<path d="M45 118 C17 102 8 72 21 39 C29 17 49 5 58 7 C80 11 87 42 78 68 C70 91 57 108 45 118Z" fill="#0c5960" stroke="#58a9a0" stroke-width="1.2"/>
+<path d="M45 111 C27 90 23 61 34 35 C41 19 55 13 63 20 C78 34 68 68 45 111Z" fill="#117c78" opacity=".9"/>
+<ellipse cx="51" cy="47" rx="17" ry="29" fill="url(#eye)" transform="rotate(17 51 47)"/>
+<ellipse cx="53" cy="46" rx="7" ry="14" fill="#082c50" transform="rotate(17 53 46)"/><ellipse cx="54" cy="43" rx="3" ry="7" fill="#e9c77f" opacity=".9"/>
+<g stroke="#83c6b2" stroke-width=".8" opacity=".65"><path d="M45 115Q12 83 20 41M45 115Q20 97 12 69M45 115Q66 86 80 49M45 115Q70 104 82 78M45 115Q30 48 57 8"/></g>
+</svg>
+<p class="eyebrow">Happy Krishna Conscious Birthday</p>
+<h1>Hare Krishna!</h1>
+<h2 class="name">Dear Nikhil Prabhuji</h2>
+<div class="rule"></div>
+<p class="blessing">May Sri Sri Radha Krishna bless you with ever-increasing devotion, boundless happiness, good health, and countless opportunities to serve Their Lordships with love.</p>
+<div class="mantra reveal" id="mantra">हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे<br>हरे राम हरे राम राम राम हरे हरे</div>
+<div class="hint" id="hint"><span class="arrow">↑</span> Swipe up to celebrate</div>
+<div class="footer">With heartfelt wishes · Hare Krishna</div>
+</section>
+</main>
+<script>
+(()=>{
+const canvas=document.getElementById('sky'),ctx=canvas.getContext('2d',{alpha:true}),hint=document.getElementById('hint'),mantra=document.getElementById('mantra'),burst=document.getElementById('burstMantra');
+let W=0,H=0,dpr=1,particles=[],last=0,active=false,hideTimer=0;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function resize(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;canvas.width=Math.round(W*dpr);canvas.height=Math.round(H*dpr);canvas.style.width=W+'px';canvas.style.height=H+'px';ctx.setTransform(dpr,0,0,dpr,0,0)}
+addEventListener('resize',resize,{passive:true});resize();
+const colors=['#f4d38a','#edaa57','#f7e7bd','#40b9b1','#287aa0','#d989a7','#a58ad4'];
+function burstFromVelocity(vx,vy){
+const speed=Math.max(0,Math.min(3.2,Math.abs(vy))),count=Math.round(45+speed*75);
+const originX=W/2,originY=H-8;
+for(let i=0;i<count;i++){
+const angle=(-Math.PI/2)+(Math.random()-.5)*(1.65+speed*.55);
+const magnitude=(2.4+speed*4.5)*(0.45+Math.random()*.8);
+const shape=Math.random()<.2?'circle':Math.random()<.17?'ribbon':'rect';
+particles.push({x:originX+(Math.random()-.5)*12,y:originY,vx:Math.sin(angle)*magnitude+(vx*.12),vy:-Math.cos(angle)*magnitude,gravity:.055+Math.random()*.045,drag:.992+Math.random()*.005,rot:Math.random()*6.28,spin:(Math.random()-.5)*.22,w:shape==='ribbon'?3+Math.random()*3:3+Math.random()*5,h:shape==='ribbon'?16+Math.random()*22:4+Math.random()*7,color:colors[Math.floor(Math.random()*colors.length)],life:260+Math.random()*130,shape});
+}
+if(particles.length>900)particles.splice(0,particles.length-900);
+if(!active){active=true;requestAnimationFrame(loop)}
+}
+function loop(t){if(!active)return;const dt=Math.min(2,(t-last||16.67)/16.67);last=t;ctx.clearRect(0,0,W,H);
+particles=particles.filter(p=>p.life>0&&p.y<H+50);
+for(const p of particles){p.vx*=p.drag;p.vy=p.vy*p.drag+p.gravity*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.rot+=p.spin*dt;p.life-=dt;
+ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot);ctx.globalAlpha=Math.min(1,p.life/45);ctx.fillStyle=p.color;
+if(p.shape==='circle'){ctx.beginPath();ctx.ellipse(0,0,p.w*.55,p.h*.55,0,0,Math.PI*2);ctx.fill()}else{ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h)}ctx.restore()}
+if(particles.length)requestAnimationFrame(loop);else{ctx.clearRect(0,0,W,H);active=false}
+}
+let start=null;
+function point(e){return {x:e.clientX,y:e.clientY,t:performance.now()}}
+function down(e){if(e.pointerType==='mouse'&&e.button!==0)return;start=point(e)}
+function up(e){if(!start)return;const end=point(e),dx=end.x-start.x,dy=end.y-start.y,elapsed=Math.max(16,end.t-start.t);start=null;
+if(dy<-22&&Math.abs(dy)>Math.abs(dx)*.8){const vx=dx/elapsed*16.67,vy=dy/elapsed*16.67;celebrate(vx,vy)}}
+function celebrate(vx,vy){if(reduced){mantra.classList.add('show');return}burstFromVelocity(vx,vy);hint.innerHTML='<span class="arrow">↻</span> Swipe again to celebrate';mantra.classList.add('show');burst.classList.add('on');clearTimeout(hideTimer);hideTimer=setTimeout(()=>burst.classList.remove('on'),2300)}
+addEventListener('pointerdown',down,{passive:true});addEventListener('pointerup',up,{passive:true});addEventListener('pointercancel',()=>start=null,{passive:true});
+let touchY=0;addEventListener('touchstart',e=>{if(e.touches[0])touchY=e.touches[0].clientY},{passive:true});
+})();
+</script>
+</body></html>
