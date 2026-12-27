@@ -70,7 +70,7 @@ function resize(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight
 addEventListener('resize',resize,{passive:true});resize();
 const colors=['#f4d38a','#edaa57','#f7e7bd','#40b9b1','#287aa0','#d989a7','#a58ad4'];
 function burstFromVelocity(vx,vy){
-const speed=Math.max(0,Math.min(3.2,Math.abs(vy))),count=Math.round(45+speed*75);
+const speed=Math.max(0,Math.min(1.8,Math.abs(vy)/35)),count=Math.round(35+speed*95);
 const originX=W/2,originY=H-8;
 for(let i=0;i<count;i++){
 const angle=(Math.random()-.5)*(0.72+speed*.16);
